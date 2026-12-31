@@ -249,6 +249,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Verify Live State",
+        "backing": "vendor"
+      },
+      {
         "name": "Veselo AI",
         "backing": "vendor"
       },

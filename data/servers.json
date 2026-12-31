@@ -14327,6 +14327,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Verify Live State",
+    "url": "https://verifylivestate.com/install/",
+    "description": "Checks public HTTPS pages and JSON endpoints against expected content and returns a signed receipt.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Creator Desk AI",
+    "tags": [
+      "verification",
+      "ai-agents",
+      "web",
+      "ci",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/creatordeskai-prog/verify-live-state",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.creatordeskai.com/mcp/verify-live-state"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "iQuota Hotels",
     "url": "https://github.com/iquota/iquota-mcp",
     "description": "Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.",
