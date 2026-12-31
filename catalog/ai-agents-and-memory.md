@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -386,6 +386,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `agent-memory` `team-memory` `handoff` `npx`
 - **<a href="https://varosity.ai/connect" target="_blank" rel="noopener noreferrer">Varosity</a>** `Vendor` `JavaScript` — Video, images, voice and music for AI agents from one account: 78 models at the provider's list price with zero markup, a daily spend cap, and no charge for failed renders. (<a href="https://github.com/varosity-ai/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-generation` `image-generation` `text-to-speech` `music-generation` `remote`
+- **<a href="https://verifylivestate.com/install/" target="_blank" rel="noopener noreferrer">Verify Live State</a>** `Vendor` `JavaScript` — Checks public HTTPS pages and JSON endpoints against expected content and returns a signed receipt. (<a href="https://github.com/creatordeskai-prog/verify-live-state" target="_blank" rel="noopener noreferrer">source</a>)  
+  `verification` `ai-agents` `web` `ci` `remote`
 - **<a href="https://veselo.ai/connect" target="_blank" rel="noopener noreferrer">Veselo AI</a>** `Vendor` `Other` — Remote MCP server connecting AI clients to 205 models across LLMs, video, image, TTS, STT, music, embeddings, and rerank via OAuth 2.1 or API key. (<a href="https://github.com/KOLAYDER69/veselo-ai" target="_blank" rel="noopener noreferrer">source</a>)  
   `multimodal` `llm` `video` `audio` `remote`
 - **<a href="https://videogen.io/videogen-mcp" target="_blank" rel="noopener noreferrer">VideoGen MCP</a>** `Vendor` `TypeScript` — Official VideoGen server for creating and editing videos, images, voiceovers, music, and avatars, then remixing and exporting projects.  
